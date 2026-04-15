@@ -1,0 +1,50 @@
+{
+	"langrev": "1",
+	"warnings": ["no-unused"],
+	"dependency-search-paths": ["lib"],
+	"dependencies": ["sdl3"],
+	"authors": ["Arjun Nair <arjunair@gmail.com>"],
+	"version": "0.1.0",
+	"sources": ["src/**"],
+	"test-sources": ["test/**"],
+	"build-dir": "build",
+	"output": "build",
+	"macos-min-version": "15.0",
+	"targets": {
+		"chip3": {
+			"type": "executable",
+			"link-args": [
+				"-framework",
+				"AVFoundation",
+				"-framework",
+				"CoreMedia",
+				"-framework",
+				"CoreVideo",
+				"-framework",
+				"CoreAudio",
+				"-framework",
+				"Cocoa",
+				"-framework",
+				"IOKit",
+				"-framework",
+				"GameController",
+				"-framework",
+				"AudioToolbox",
+				"-framework",
+				"CoreHaptics",
+				"-framework",
+				"ForceFeedback",
+				"-framework",
+				"Carbon",
+				"-framework",
+				"Metal",
+				"-framework",
+				"QuartzCore",
+				"-framework",
+				"UniformTypeIdentifiers"
+			]
+		}
+	},
+	"cpu": "generic",
+	"opt": "O0"
+}
